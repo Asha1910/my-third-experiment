@@ -1,0 +1,6 @@
+NAME:CHOUDUVADA ASHA SRI
+EMAIL:ashasrichouduvada@gmail.com
+PASSWORD:ASHA1910
+GROUP:BCA
+YEAR:final year
+FEES:61,000
